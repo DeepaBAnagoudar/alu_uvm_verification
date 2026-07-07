@@ -1,0 +1,6 @@
+sim/*
+!sim/.gitkeep
+*.wlf
+transcript
+work/
+*.vstf
